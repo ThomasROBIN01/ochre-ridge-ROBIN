@@ -53,3 +53,11 @@ A total of 15 sample frames have been collected and saved in `ochre-ridge-ROBIN/
 **Note**: The classification threshold is set to 0.4.
 
 **Observation:** All 5 false positives have a blocked probability between 0.412 and 0.51, relatively close to the classification threshold. Lighting variations and shadows appear to contribute to some of these incorrect predictions. Based on these results, increasing the threshold to around 0.55 could potentially improve the classification.
+
+
+## Part 4 — Choose your decoy
+5 decoys considered:
+- a dark blue jacket
+- some white tissues
+- a box of tissues (blueish)
+- compostable green bags (dog poo bags)
