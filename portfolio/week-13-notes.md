@@ -1,7 +1,9 @@
 # Week 13 — Pipeline Link and Audit Design
 
-To achieve communication with the workstation, a script running on it to receive and communicate with the jetbot was required and has been provided in at3-jetbot-vlm/workstation_server.py.
-To send and save automatically frames to the workstation when the jetbot is blocked, the combined behaviour has been modified to add that part, in a separate notebook, to avoid the jetbot taking these frames when not needed. This notebook can be find in at3-jetbot-vlm/FramesCapture_live_demo_road_collision&road_following.ipynb.
+To establish communication between the JetBot and the workstation, a *Flask server* (Python script) was created to receive and process the data sent by the JetBot. This script can be found in `at3-jetbot-vlm/workstation_server.py`.
+
+To automatically capture, send and save frames to the workstation whenever the JetBot detects a blocked path, the combined behaviour notebook was modified. These modifications were implemented in a separate notebook to preserve the original combined behaviour and avoid unnecessary frame captures during normal operation.
+This modified notebook can be found in `at3-jetbot-vlm/FramesCapture_live_demo_road_collision&road_following.ipynb`.
 
 ## Part 1 — Frame out, reply back: link the JetBot to the workstation
 
