@@ -1,0 +1,10 @@
+# Local-only / generated artefacts — never submit these
+*_trt.pth
+*.engine
+*.zip
+_local-*
+
+# Python / Jupyter cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

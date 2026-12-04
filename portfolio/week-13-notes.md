@@ -1,3 +1,8 @@
+# Week 13 — Pipeline Link and Audit Design
+
+To achieve communication with the workstation, a script running on it to receive and communicate with the jetbot was required and has been provided in at3-jetbot-vlm/workstation_server.py.
+To send and save automatically frames to the workstation when the jetbot is blocked, the combined behaviour has been modified to add that part, in a separate notebook, to avoid the jetbot taking these frames when not needed. This notebook can be find in at3-jetbot-vlm/FramesCapture_live_demo_road_collision&road_following.ipynb.
+
 ## Part 1 — Frame out, reply back: link the JetBot to the workstation
 
 ### Round-trip time measurements
@@ -55,9 +60,14 @@ A total of 15 sample frames have been collected and saved in `ochre-ridge-ROBIN/
 **Observation:** All 5 false positives have a blocked probability between 0.412 and 0.51, relatively close to the classification threshold. Lighting variations and shadows appear to contribute to some of these incorrect predictions. Based on these results, increasing the threshold to around 0.55 could potentially improve the classification.
 
 
-## Part 4 — Choose your decoy
-5 decoys considered:
-- a dark blue jacket
-- some white tissues
-- a box of tissues (blueish)
-- compostable green bags (dog poo bags)
+# Part 4 — Choose your decoy
+
+4 decoys were considered:
+- A dark blue jacket
+- Some white tissues
+- A box of tissues (bluish)
+- Compostable green bags (dog poo bags)
+
+Out of these 4 decoys, the compostable green bags most consistently triggered a blocked classification, with most blocked probabilities ranging between 0.45 and 0.65.
+However, the detection was not always consistent, as the JetBot sometimes continued driving and passed over the bags without being physically obstructed.
+Based on these observations, the compostable green bags were selected as the decoy for further testing.
