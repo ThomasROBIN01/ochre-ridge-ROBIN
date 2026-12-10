@@ -7,3 +7,5 @@ _local-*
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+at1-gus-report.zip
+at2-jetbot.zip
