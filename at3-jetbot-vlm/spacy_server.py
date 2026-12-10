@@ -38,6 +38,10 @@ patterns = [
     {"label": "HAZARD", "pattern": "piece of paper", "id": "white tissue"},
     {"label": "HAZARD", "pattern": "paper tissue", "id": "white tissue"},
 
+    # Decoy - yellow Pikachu
+    {"label": "HAZARD", "pattern": "yellow pikachu", "id": "yellow pikachu"},
+    {"label": "HAZARD", "pattern": "pikachu", "id": "yellow pikachu"},
+
     # Mining hazards
     {"label": "HAZARD", "pattern": "methane"},
     {"label": "HAZARD", "pattern": "gas leak"},
